@@ -1,5 +1,11 @@
 import express from "express";
 import fs from "fs";
+import winston from "winston";
+import {levels} from "./variables.js";
+
+const logger = winston.createLogger({
+  levels: levels
+});
 
 let api = express();
 
